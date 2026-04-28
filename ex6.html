@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+</head>
+
+<body>
+    <h1>My Website</h1>
+
+    <ul>
+        <li><a href="ex6.html">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Profile</a></li>
+    </ul>
+
+    <h2>Introduction</h2>
+    <p>This is my personal page.</p>
+    <img src="per.jpg" width="200px">
+    <br>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/RZePJkuoFsw?si=lHuY9UVYxj469s9R"
+        title="YouTube video player" frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br>
+    <video width="320" height="240" controls>
+        <source src="video.mp4" type="video/mp4">
+    </video>
+
+
+
+    <h2>Location</h2>
+    <p>Here is my location:</p>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3260.420079541791!2d-3.890148225202586!3d35.19600395647797!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd742d9e2b1229d9%3A0x31c92df8e3fd96e2!2sCentre%20Hospitalier%20Provincial%20Mohammed%20VI_Al%20Hoce%C3%AFma!5e0!3m2!1sfr!2sma!4v1776927117697!5m2!1sfr!2sma"
+        width="560" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+    <h2>Registration Form</h2>
+
+    <h3>Personal Info</h3>
+    <form>
+        <label>Full Name:</label> <input type="text" name="fullname">
+        <br><br>
+        <label>Email:</label> <input type="email" name="email" placeholder="____"><br><br>
+        <label>Password:</label> <input type="password"><br><br>
+        <label>Age:</label> <input type="number"><br><br>
+        <label>Date of Birth:</label> <input type="text" placeholder="mm/dd/yyyy"><br><br>
+
+        <h3>Gender</h3>
+        <input type="radio" value="Male"> Male
+        <input type="radio" value="Female"> Female
+        <input type="radio" value="Other"> Other<br><br>
+
+        <h3>Skills</h3>
+        <input type="checkbox" value="HTML"> HTML
+        <input type="checkbox" value="CSS"> CSS
+        <input type="checkbox" value="JavaScript"> JavaScript
+        <input type="checkbox" value="React"> React<br><br>
+
+        <h3>Country</h3>
+        <select name="country">
+            <option>Morocco</option>
+        </select><br><br>
+
+        <h3>Preferences</h3>
+        Receive notifications:
+        <input type="radio" value="yes"> Yes
+        <input type="radio" value="no"> No<br><br>
+
+        <label>Level:</label>
+        <select>
+            <option>Beginner</option>
+        </select><br><br>
+
+        <h3>Message</h3>
+        <textarea name="message" rows="5" cols="40"></textarea><br><br>
+
+        <button>Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+
+</html>

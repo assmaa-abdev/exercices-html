@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+
+<body>
+
+    <form action="#">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label>Full Name:</label>
+            <input type="text"><br><br>
+
+            <label>Email:</label>
+            <input type="email"><br><br>
+
+            <label>Password:</label>
+            <input type="password"><br><br>
+
+            <label for="age">Age:</label>
+            <input type="number"><br><br>
+
+            <label f>Date of Birth:</label>
+            <input type="date">
+        </fieldset>
+
+        <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" value="other">
+            <label>Other</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Skills</legend>
+            <input type="checkbox" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" value="CSS">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" value="JavaScript">
+            <label>JavaScript</label>
+
+            <input type="checkbox" value="React">
+            <label>React</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Country</legend>
+            <label>Select country:</label>
+            <select>
+                <option value="morocco">Morocco</option>
+                <option value="france">France</option>
+                <option value="spain">Spain</option>
+                <option value="germany">Germany</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Message</legend>
+            <textarea rows="4" cols="30"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Upload</legend>
+            <label for="file">Upload image:</label>
+            <input type="file">
+        </fieldset>
+
+        <br>
+        <button>Send</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+
+</html>
